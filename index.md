@@ -14,4 +14,4 @@ Hi! I am a Computer Engineering student at UCSD.
 
 ![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
 
-[Next Page](./new_file.html)
+[Next Page](./new_file.md)
